@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Time Manager</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>Menu</h2>
+
+    <button><i class="fas fa-chart-line"></i> Dashboard</button>
+    <button><i class="fas fa-plus"></i> Add Task</button>
+    <button><i class="fas fa-clock"></i> Timer</button>
+
+    <br><br>
+
+    <button id="themeToggle">
+      <i class="fas fa-moon"></i> Dark Mode
+    </button>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <!-- HEADER -->
+    <div class="header">
+      ⏳ Time Manager
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="card">
+      <h3><i class="fas fa-chart-pie"></i> Progress</h3>
+      <p id="progressText">0% completed</p>
+
+      <div class="progress-bar">
+        <div id="progressBar"></div>
+      </div>
+    </div>
+
+    <!-- ADD TASK -->
+    <div class="card">
+      <h3><i class="fas fa-plus-circle"></i> Add Task</h3>
+
+      <input id="taskInput" placeholder="Enter task">
+      <input id="taskDate" type="date">
+
+      <select id="taskPriority">
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+
+      <!-- FIXED BUTTON -->
+      <button id="addBtn">Add</button>
+    </div>
+
+    <!-- TASK LIST -->
+    <div class="card">
+      <h3><i class="fas fa-list"></i> Today's Tasks</h3>
+      <div id="taskList"></div>
+    </div>
+
+    <!-- TIMER -->
+    <div class="card">
+      <h3><i class="fas fa-stopwatch"></i> Study Timer</h3>
+
+      <h2 id="timerDisplay">25:00</h2>
+
+      <!-- FIXED BUTTONS -->
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+  </div>
+
+  <!-- JS (MUST BE LAST) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
